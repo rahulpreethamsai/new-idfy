@@ -1,0 +1,30 @@
+export const teamData = {
+  "ashok-hariharan": {
+    name: "Ashok Hariharan",
+    slogan: "#EnergizerBunny #DataGeek #ProblemSolver #CEO",
+    socialIcon: "/new-assets/aLinkedIn.png",
+    image: "/new-assets/ashokImg.png",
+    content1: "Ashok started his career in semi-conductors, building high-speed network processors. His MBA degree took him away from Engineering and into the world of Business Strategy. He worked with British Telecom in London for 5 years before deciding that his heart lay in creating value grounds-up. He started IDfy out of his living room in Mumbai’s suburb of Bandra.",
+    content2: "At IDfy, other than giving direction to the company, Ashok takes keen interest in product innovations. He is the chief problem solver, using data and logic to solve tech and process problems.",
+    content3: "He is also the chief entertainer in the office, pulling pranks and also celebrating mini-victories at work everyday with the employees happily.",
+    claimToFame: "Accidental MBA",
+    quote: {
+      text: "Giving people freedom so they unlock great things",
+      leftLogo: "/new-assets/quote1.png",
+      rightLogo: "/new-assets/quote2.png",
+    },
+    hobbies: "Scuba Diving | History and Mythology | Basketball | Whiskey Aficionado & Collector",
+  },
+  "paritosh-desai": {
+    name: "Paritosh Desai",
+    slogan: "#StyleBhai #IceCool #AgonyUncle #CPO",
+    socialIcon: "/new-assets/aLinkedIn.png",
+    image: "/new-assets/desaiImg.png",
+    content1: "Paritosh has over 20 years of experience leading product management function across the globe. He started his career in consulting – building tech strategies and implementing multi-year transformation projects across multiple industry segments – Telecom, Retail, Insurance and Financial Services with clients like Goldman Sachs, Allstate, Transworld, AXA, Alltel etc." ,
+    content2 : "With a Masters in Design Methods from Institute of Design, Chicago and Masters in Environmental Engineering from Illinois Tech, Paritosh has been instrumental in shaping the startup eco-system for over 10 years. Before joining IDfy in March 2020, Paritosh headed the product division at Ridlr, which was acquired by Ola. " ,
+    content3: "At IDfy, Paritosh played a crucial role in not just building the amazing product team but also in developing new product lines for IDfy.",
+    claimToFame: "An alumni of 15 educational institutions (Thankfully not because he was kicked out : P)",
+    quote: null,
+    hobbies: "Biking | Travelling",
+  },
+};
