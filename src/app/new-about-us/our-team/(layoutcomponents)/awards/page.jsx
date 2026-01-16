@@ -26,7 +26,8 @@ function AboutUsAwardsLayout() {
               src={award.imgSrc} 
               alt={award.desc} 
               width={award.width} 
-              height={80} 
+              height={80}
+              style={{ height: "auto" }} 
               className="object-contain" 
             />
           </div>
@@ -43,7 +44,8 @@ function AboutUsAwardsLayout() {
               src={cert.imgSrc} 
               alt={cert.desc} 
               width={cert.width} 
-              height={60} 
+              height={60}
+              style={{ height: "auto" }} 
               className="object-contain" 
             />
           </div>

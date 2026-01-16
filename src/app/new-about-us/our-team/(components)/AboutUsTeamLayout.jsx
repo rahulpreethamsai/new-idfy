@@ -19,7 +19,7 @@ const AboutUsTeamLayout = ({ name, slogan, socialIcon, image, content1, content2
             )}
           </div>
           <div className="bg-white p-5 md:w-[40%] flex justify-center rounded-xl shadow-sm">
-            <Image src={image} alt={name} width={250} height={250} className="rounded-lg object-cover object-center" />
+            <Image src={image} alt={name} width={250} height={250} style={{ height: "auto" }} className="rounded-lg object-cover object-center" />
           </div>
         </section>
 
